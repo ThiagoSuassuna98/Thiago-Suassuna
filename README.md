@@ -87,25 +87,3 @@ Em breve, esta seção apresentará meus principais projetos, suas arquiteturas,
 *Desenvolvimento com propósito. Engenharia com precisão.*
 
 </div>
-
-## 🚀 Featured Project | Projeto em Destaque
-
-### LugDocs — Document Management Platform
-
-**PT-BR**
-
-O LugDocs é uma plataforma de gestão documental em desenvolvimento, concebida para oferecer organização, controle e segurança no gerenciamento de documentos digitais.
-
-O projeto envolve desenvolvimento backend, arquitetura de software, isolamento de dados e mecanismos de proteção criptográfica.
-
-**Tecnologias:** PHP · Laravel · MariaDB
-
-**EN**
-
-LugDocs is a document management platform under development, designed to provide organization, control, and security for digital document management.
-
-The project involves backend engineering, software architecture, data isolation, and cryptographic protection mechanisms.
-
-**Repository:** [lugfoundry-hub/lugdocs](https://github.com/lugfoundry-hub/lugdocs)
-
-**Organization:** [LUG Foundry](https://github.com/lugfoundry-hub)
