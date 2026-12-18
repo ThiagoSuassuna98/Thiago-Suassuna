@@ -76,9 +76,71 @@ I'm particularly interested in:
 | Inteligência Artificial | Artificial Intelligence |
 | Desenvolvimento Backend | Backend Development |
 
-## 🚀 Projetos | Projects
 
-Em breve, esta seção apresentará meus principais projetos, suas arquiteturas, tecnologias e documentação técnica.
+## 🚀 Projetos em Destaque | Featured Projects
+
+### 📁 LugDocs
+**Enterprise Document Management Platform**
+
+Plataforma de gestão documental desenvolvida com foco em organização, segurança e controle de acesso a documentos.
+
+- Backend desenvolvido com Laravel e PHP.
+- Banco de dados relacional com MariaDB.
+- Controle de acesso e isolamento de dados.
+- Desenvolvimento de mecanismos de segurança e criptografia.
+
+**Technologies:** PHP · Laravel · MariaDB · Cryptography
+
+[🔗 Repository](https://github.com/lugfoundry-hub/lugdocs)
+
+---
+
+### 🔐 PHP Cryptography Lab
+**Cryptography and Security Engineering**
+
+Laboratório educacional dedicado à implementação e demonstração de primitivas criptográficas em PHP.
+
+- AES-256-GCM authenticated encryption.
+- HMAC-SHA-256 message integrity.
+- Password hashing and verification.
+- Automated security tests with PHPUnit.
+
+**Technologies:** PHP · OpenSSL · Composer · PHPUnit
+
+[🔗 Repository](https://github.com/ThiagoSuassuna98/php-cryptography-lab)
+
+---
+
+### 🧪 PHPUnit Testing Lab
+**Automated Software Testing**
+
+Laboratório dedicado à qualidade e confiabilidade de software por meio de testes automatizados.
+
+- Unit testing.
+- Integration testing.
+- Mocks and stubs.
+- Test coverage and quality practices.
+
+**Technologies:** PHP · PHPUnit
+
+[🔗 Repository](https://github.com/ThiagoSuassuna98/phpunit-testing-lab)
+
+---
+
+### 🗄️ Database Engineering Lab
+**Database Design and Optimization**
+
+Projeto dedicado à modelagem e engenharia de bancos de dados relacionais.
+
+- Relational database modeling.
+- Entity-Relationship diagrams.
+- Advanced SQL.
+- Indexing and query optimization.
+- Referential integrity.
+
+**Technologies:** SQL · MySQL · MariaDB
+
+[🔗 Repository](https://github.com/ThiagoSuassuna98/database-engineering-lab)
 
 ## 📫 Contato | Connect
 
